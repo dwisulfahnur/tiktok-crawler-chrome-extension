@@ -1,0 +1,237 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 380px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+/* ── Header ── */
+.header {
+  background: linear-gradient(135deg, #010101 0%, #ff0050 100%);
+  color: #fff;
+  padding: 11px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+
+.hashtag-label {
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 2px 9px;
+  border-radius: 10px;
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── Status bar ── */
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 14px;
+  background: #f8f8f8;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.status-text {
+  font-size: 12px;
+  color: #666;
+}
+
+.badge {
+  background: #ff0050;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  min-width: 26px;
+  text-align: center;
+}
+
+/* ── Controls ── */
+.controls {
+  padding: 10px 14px;
+  border-bottom: 1px solid #ebebeb;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.scroll-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  user-select: none;
+}
+
+select {
+  margin-left: auto;
+  font-size: 12px;
+  padding: 3px 6px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  color: #333;
+}
+
+.filter-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.filter-row label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #555;
+  white-space: nowrap;
+}
+
+input[type="date"] {
+  font-size: 11px;
+  padding: 3px 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+}
+
+.button-row {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  flex: 1;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+button:not(.danger) {
+  background: #ff0050;
+  color: #fff;
+}
+
+button:not(.danger):hover:not(:disabled) {
+  background: #d9003f;
+}
+
+button:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+button.danger {
+  background: #f2f2f2;
+  color: #c00;
+}
+
+button.danger:hover {
+  background: #ffe0e4;
+}
+
+/* ── Post list ── */
+.post-list {
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.post-list:empty::after {
+  content: 'Scroll a TikTok hashtag page to collect posts.';
+  display: block;
+  padding: 20px 14px;
+  font-size: 12px;
+  color: #aaa;
+  text-align: center;
+}
+
+.post-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border-bottom: 1px solid #f3f3f3;
+}
+
+.post-card:last-child {
+  border-bottom: none;
+}
+
+.post-thumb {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 5px;
+  flex-shrink: 0;
+  background: #f0f0f0;
+  display: block;
+}
+
+.no-image {
+  width: 46px;
+  height: 46px;
+  border-radius: 5px;
+  flex-shrink: 0;
+  background: #eee;
+}
+
+.post-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.post-author {
+  font-size: 12px;
+  font-weight: 600;
+  color: #111;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.post-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3px;
+  font-size: 11px;
+  color: #888;
+}
+
+.post-date {
+  color: #bbb;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TikTok Crawler</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span class="title">TikTok Crawler</span>
+    <span id="hashtagLabel" class="hashtag-label"></span>
+  </div>
+
+  <div class="status-bar">
+    <span id="statusText" class="status-text">Idle — open a TikTok hashtag page</span>
+    <span id="postCount" class="badge">0</span>
+  </div>
+
+  <div class="controls">
+    <div class="scroll-row">
+      <label class="toggle-label">
+        <input type="checkbox" id="scrollToggle">
+        Auto Scroll
+      </label>
+      <select id="speedSelect">
+        <option value="3000">Slow (3 s)</option>
+        <option value="2000" selected>Normal (2 s)</option>
+        <option value="1000">Fast (1 s)</option>
+      </select>
+    </div>
+
+    <div class="filter-row">
+      <label>From <input type="date" id="dateFrom"></label>
+      <label>To <input type="date" id="dateTo"></label>
+    </div>
+
+    <div class="button-row">
+      <button id="exportBtn" disabled>Export CSV</button>
+      <button id="clearBtn" class="danger">Clear Data</button>
+    </div>
+  </div>
+
+  <div id="postList" class="post-list"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
